@@ -1,0 +1,39 @@
+{
+  "business_name": "Fullerton Auto Repair Clinic",
+  "phone": ["(714) 525-7522", "(714) 525-7528"],
+  "email": null,
+  "address": "148 Lloyd Avenue, Fullerton, CA 92833",
+  "hours": "Monday-Friday: 8am to 5pm | Saturday: By Appointment Only",
+  "services": [
+    "Auto Mechanic Services",
+    "Body Shop Services",
+    "Accident Repair",
+    "Mechanical Diagnosis and Repair",
+    "Domestic Vehicle Service",
+    "European Vehicle Service",
+    "Asian Vehicle Service"
+  ],
+  "about_text": "Fullerton Auto Repair Clinic is a family owned and operated repair facility committed to providing honest and affordable auto repairs to the Fullerton community and surrounding areas. We offer a full range of mechanical repair and body repair services for Domestic, European and Asian manufactured vehicles. We are approved by major US insurance companies.",
+  "tagline": "Committed to providing honest and affordable auto repairs to the Fullerton community and surrounding areas.",
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {
+    "yelp": "http://www.yelp.com/biz/fullerton-auto-repair-clinic-fullerton"
+  },
+  "brand_colors": {
+    "primary": "#980000",
+    "secondary": "#222222"
+  },
+  "meta_keywords": "auto repair, car repair, auto fullerton, fullerton auto repair, auto repair anaheim, car repair fullerton, automobile repair",
+  "meta_description": "Fullerton Auto Repair Clinic - Family owned and operated auto repair and body shop serving Fullerton and surrounding areas since early 2000s.",
+  "insurance_approved": true,
+  "vehicle_types": ["Domestic", "European", "Asian"],
+  "images_downloaded": [
+    "assets/images/auto-mechanic.webp",
+    "assets/images/repair-home.webp",
+    "assets/images/bodyshop-home.webp",
+    "assets/images/map.webp",
+    "assets/images/yelp-badge.webp",
+    "favicon.ico"
+  ]
+}

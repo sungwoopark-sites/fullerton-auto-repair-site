@@ -1,0 +1,56 @@
+/* ===========================
+   ANIMATIONS – non-critical, deferred
+   =========================== */
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children in grids */
+.services-grid .reveal:nth-child(2),
+.footer-inner > *:nth-child(2) { transition-delay: .1s; }
+.services-grid .reveal:nth-child(3),
+.footer-inner > *:nth-child(3) { transition-delay: .2s; }
+
+/* Pulse on CTA buttons in hero */
+@keyframes pulse-border {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(152,0,0,.4); }
+  50%       { box-shadow: 0 0 0 8px rgba(152,0,0,0); }
+}
+.hero .btn-primary { animation: pulse-border 2.4s infinite; }
+.hero .btn-primary:hover { animation: none; }
+
+/* Info chips fade-in stagger */
+.hero-info-row .info-chip {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: chipIn .5s ease forwards;
+}
+.hero-info-row .info-chip:nth-child(1) { animation-delay: .6s; }
+.hero-info-row .info-chip:nth-child(2) { animation-delay: .75s; }
+.hero-info-row .info-chip:nth-child(3) { animation-delay: .9s; }
+@keyframes chipIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Vehicle badge hover shimmer */
+.vehicle-badge {
+  position: relative;
+  overflow: hidden;
+}
+.vehicle-badge::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,.18) 50%, transparent 100%);
+  transform: translateX(-100%);
+  transition: transform .4s;
+}
+.vehicle-badge:hover::after { transform: translateX(100%); }
